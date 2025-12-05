@@ -1,0 +1,526 @@
+
+<!-- Wrapper that will scale to fill 100% width -->
+<div id="layout-wrapper">
+  <!-- Your entire layout content: all rows, table, etc. -->
+<div id="myText" style="position: relative;">
+
+<div class="ritz grid-container" style="margin-left:-8px; margin-top:-8px;" dir="ltr">
+  <table class="waffle" cellspacing="0" cellpadding="0">
+
+    <tbody>
+      <tr style="height: 20px">
+        <th id="0R0" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s0" dir="ltr" colspan="4" rowspan="2" id="Team 1"></td>
+        <td class="s1" dir="ltr" colspan="3" rowspan="2 id="roundText" ">Round 1</td>
+        <td class="s2" dir="ltr" colspan="4" rowspan="2"></td>
+      </tr>
+      <tr style="height: 35px">
+        <th id="0R1" style="height: 35px;" class="row-headers-background">
+        </th>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R2" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s16" dir="ltr">Question #</td>
+        <td class="s3" dir="ltr" colspan="3">Results</td>
+        <td class="s4" colspan="3" rowspan="11">
+          <div style="width:265px;height:366px;"><img src="https://docs.google.com/drawings/d/e/2PACX-1vRzPzwQdrVGADLtZjfRzUU5BEx80OkulS16QsmWxiFhJcrZ-g_K08WdOGE1jzeccNP-98WdSOPz7QUv/pub?w=1440&h=1080" style="width:inherit;height:inherit;object-fit:cover;object-position:center bottom;pointer-events:none;" /></div>
+        </td>
+        <td class="s16" dir="ltr">Question #</td>
+        <td class="s3" dir="ltr" colspan="3">Results</td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R3" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q1</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="1">​</span></td>
+        <td class="s5" dir="ltr">Q1</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="8">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R4" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q2</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="2"></span></td>
+        <td class="s5" dir="ltr">Q2</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="9">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R5" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q3</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="3">​</span></td>
+        <td class="s5" dir="ltr">Q3</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="10">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R6" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q4</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="4">​</span></td>
+        <td class="s5" dir="ltr">Q4</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="11">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R7" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q5</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="5">​</span></td>
+        <td class="s5" dir="ltr">Q5</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="12">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R8" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q6</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="6">​</span></td>
+        <td class="s5" dir="ltr">Q6</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="13">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R9" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s5" dir="ltr">Q7</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="7">​</span></td>
+        <td class="s5" dir="ltr">Q7</td>
+        <td class="s15" dir="ltr" colspan="3"><span class="s6" id="14">​</span></td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R10" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s7" dir="ltr" colspan="4">• TOTALS •</td>
+        <td class="s7" dir="ltr" colspan="4">• TOTALS •</td>
+      </tr>
+      <tr style="height: 56px">
+        <th id="0R11" style="height: 56px;" class="row-headers-background">
+        </th>
+        <td class="s8" dir="ltr">Round One<br>Total </td>
+        <td class="s9" dir="ltr">Correct</td>
+        <td class="s10" dir="ltr">Rebound<br>Correct</td>
+        <td class="s9" dir="ltr">Incorrect</td>
+        <td class="s8" dir="ltr">Round One<br>Total </td>
+        <td class="s9" dir="ltr">Correct</td>
+        <td class="s10" dir="ltr">Rebound<br>Correct</td>
+        <td class="s9" dir="ltr">Incorrect</td>
+      </tr>
+      <tr style="height: 20px">
+        <th id="0R12" style="height: 20px;" class="row-headers-background">
+        </th>
+        <td class="s11" id="rt1">0</td>
+        <td class="s12" id="c1">0</td>
+        <td class="s12" id="rc1">0</td>
+        <td class="s12" id="i1">0</td>
+        <td class="s11" id="rt2">0</td>
+        <td class="s12" id="c2">0</td>
+        <td class="s12" id="rc2">0</td>
+        <td class="s12" id="i2">0</td>
+      </tr>
+      <tr style="height: 81px">
+        <th id="0R13" style="height: 81px;" class="row-headers-background">
+        </th>
+        <td class="s13" colspan="4" id="mt1">0</td>
+        <td class="s14" dir="ltr" colspan="3"></td>
+        <td class="s13" colspan="4">0</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+  <div class="overlay"></div>
+</div>
+  </div>
+</div><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Full Width Responsive Layout</title>
+<style>
+/* Your CSS styles, including all your provided styles */
+
+.waffle a {
+  color: inherit;
+}
+.waffle .s14 {
+  background-color: #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 55pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s0 {
+  background-color: #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: Arial;
+  font-size: 30pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s4 {
+  background-color: #ffffff;
+  text-align: center;
+  color: #000000;
+  font-family: Arial;
+  font-size: 10pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 0;
+}
+.waffle .s6 {
+  text-align: center;
+  display: inline-block;
+  color: #000000;
+  margin-left: 6px;
+  width: auto;
+  max-width: none;
+  white-space: nowrap;
+}
+.waffle .s11 {
+  border-right: 3px SOLID #bf9000;
+  border-left: 3px SOLID #bf9000;
+  background-color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 13pt;
+  vertical-align: top;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s13 {
+  background-color: #bf9000;
+  text-align: center;
+  color: #000000;
+  font-family: Arial;
+  font-size: 55pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s12 {
+  background-color: #ffffff;
+  border-right: 3px SOLID #bf9000;
+  text-align: center;
+  font-family: Arial;
+  font-size: 13pt;
+  vertical-align: top;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s3 {
+  border-right: 3px SOLID #bf9000;
+  background-color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 16pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s8 {
+  border-right: 3px SOLID #bf9000;
+  border-left: 3px SOLID #bf9000;
+  background-color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 13pt;
+  vertical-align: top;
+  white-space: normal;
+  overflow: hidden;
+  word-wrap: break-word;
+  padding: 2px 3px;
+}
+.waffle .s10 {
+  background-color: #ffffff;
+  border-right: 3px SOLID #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 13pt;
+  vertical-align: top;
+  white-space: normal;
+  overflow: hidden;
+  word-wrap: break-word;
+  padding: 2px 3px;
+}
+.waffle .s7 {
+  background-color: #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: Arial;
+  font-size: 14pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s5 {
+  background-color: #ffffff;
+  border-left: 3px SOLID #bf9000;
+  text-align: center;
+  color: #000000;
+  font-family: Arial;
+  font-size: 16pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s15 {
+  background-color: #ffffff;
+  text-align: center;
+  color: #000000;
+  font-family: Arial;
+  font-size: 16pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s9 {
+  background-color: #ffffff;
+  border-right: 3px SOLID #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 13pt;
+  vertical-align: top;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s2 {
+  background-color: #bf9000;
+  text-align: center;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: Arial;
+  font-size: 36pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s1 {
+  background-color: #f1c232;
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  color: #000000;
+  font-family: Arial;
+  font-size: 36pt;
+  vertical-align: middle;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+.waffle .s16 {
+  border-left: 3px SOLID #bf9000;
+  background-color: #ffffff;
+  text-align: center;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+  font-size: 16pt;
+  vertical-align: bottom;
+  white-space: nowrap;
+  padding: 2px 3px;
+}
+
+/* Overlay style to block selection and interaction */
+.overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0);
+  z-index: 9999;
+  pointer-events: auto;
+  user-select: none;
+}
+
+/* Make the whole layout scale based on window size, via JavaScript */
+#layout-wrapper {
+  width: 800px; /* your original design width */
+  margin: 0 auto;
+  transform-origin: top left;
+  /* scale will be set dynamically via JS */
+}
+</style>
+</head>
+<body>
+
+<!-- Wrapper that will be scaled to fill 100% width -->
+<div id="layout-wrapper">
+  <div style="position: relative;">
+    <!-- Your entire original content here: all rows, images, etc. -->
+    <div class="ritz grid-container" style="margin-left:-8px; margin-top:-8px;" dir="ltr">
+      <table class="waffle" cellspacing="0" cellpadding="0">
+        <tbody>
+          <!-- All your rows, including headers, questions, totals, etc. -->
+          <tr style="height: 20px">
+            <th id="0R0" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s0" dir="ltr" colspan="4" rowspan="2" id="Team 1"></td>
+            <td class="s1" dir="ltr" colspan="3" rowspan="2" id="roundText">Round 1</td>
+            <td class="s2" dir="ltr" colspan="4" rowspan="2"></td>
+          </tr>
+          <tr style="height: 35px">
+            <th id="0R1" style="height: 35px;" class="row-headers-background"></th>
+          </tr>
+          <tr style="height: 20px">
+            <th id="0R2" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s16" dir="ltr">Question #</td>
+            <td class="s3" dir="ltr" colspan="3">Results</td>
+            <td class="s4" colspan="3" rowspan="11">
+              <div style="width:265px;height:366px;">
+                <img src="https://docs.google.com/drawings/d/e/2PACX-1vRzPzwQdrVGADLtZjfRzUU5BEx80OkulS16QsmWxiFhJcrZ-g_K08WdOGE1jzeccNP-98WdSOPz7QUv/pub?w=1440&h=1080" style="width:inherit;height:inherit;object-fit:cover;object-position:center bottom;pointer-events:none;" />
+              </div>
+            </td>
+          </tr>
+          <!-- Continue all your remaining rows exactly as you provided -->
+          
+          <!-- Example: Q1 row -->
+          <tr style="height: 20px">
+            <th id="0R3" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q1</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="1">​</span></td>
+            <td class="s5" dir="ltr">Q1</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="8">​</span></td>
+          </tr>
+          
+          <!-- Q2 -->
+          <tr style="height: 20px">
+            <th id="0R4" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q2</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="2"></span></td>
+            <td class="s5" dir="ltr">Q2</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="9">​</span></td>
+          </tr>
+          
+          <!-- Q3 -->
+          <tr style="height: 20px">
+            <th id="0R5" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q3</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="3">​</span></td>
+            <td class="s5" dir="ltr">Q3</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="10">​</span></td>
+          </tr>
+          
+          <!-- Q4 -->
+          <tr style="height: 20px">
+            <th id="0R6" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q4</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="4">​</span></td>
+            <td class="s5" dir="ltr">Q4</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="11">​</span></td>
+          </tr>
+          
+          <!-- Q5 -->
+          <tr style="height: 20px">
+            <th id="0R7" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q5</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="5">​</span></td>
+            <td class="s5" dir="ltr">Q5</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="12">​</span></td>
+          </tr>
+          
+          <!-- Q6 -->
+          <tr style="height: 20px">
+            <th id="0R8" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q6</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="6">​</span></td>
+            <td class="s5" dir="ltr">Q6</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="13">​</span></td>
+          </tr>
+          
+          <!-- Q7 -->
+          <tr style="height: 20px">
+            <th id="0R9" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s5" dir="ltr">Q7</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="7">​</span></td>
+            <td class="s5" dir="ltr">Q7</td>
+            <td class="s15" dir="ltr" colspan="3"><span class="s6" id="14">​</span></td>
+          </tr>
+          
+          <!-- Totals row -->
+          <tr style="height: 20px">
+            <th id="0R10" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s7" colspan="4">• TOTALS •</td>
+            <td class="s7" colspan="4">• TOTALS •</td>
+          </tr>
+          
+          <!-- Summary totals -->
+          <tr style="height: 56px">
+            <th id="0R11" style="height: 56px;" class="row-headers-background"></th>
+            <td class="s8" >Round One<br>Total </td>
+            <td class="s9" >Correct</td>
+            <td class="s10" >Rebound<br>Correct</td>
+            <td class="s9" >Incorrect</td>
+            <td class="s8" >Round One<br>Total </td>
+            <td class="s9" >Correct</td>
+            <td class="s10" >Rebound<br>Correct</td>
+            <td class="s9" >Incorrect</td>
+          </tr>
+          
+          <!-- Totals data -->
+          <tr style="height: 20px">
+            <th id="0R12" style="height: 20px;" class="row-headers-background"></th>
+            <td class="s11" id="rt1">0</td>
+            <td class="s12" id="c1">0</td>
+            <td class="s12" id="rc1">0</td>
+            <td class="s12" id="i1">0</td>
+            <td class="s11" id="rt2">0</td>
+            <td class="s12" id="c2">0</td>
+            <td class="s12" id="rc2">0</td>
+            <td class="s12" id="i2">0</td>
+          </tr>
+          
+          <!-- Final total -->
+          <tr style="height: 81px">
+            <th id="0R13" style="height: 81px;" class="row-headers-background"></th>
+            <td class="s13" colspan="4" id="mt1">0</td>
+            <td class="s14" colspan="3"></td>
+            <td class="s13" colspan="4">0</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Overlay to block interaction -->
+    <div class="overlay"></div>
+  </div>
+</div>
+
+<script>
+  // Function to scale the entire layout to fill 100% width
+  function scaleLayout() {
+    const wrapper = document.getElementById('layout-wrapper');
+    const baseWidth = 800; // your design width
+    const windowWidth = window.innerWidth;
+    const scale = windowWidth / baseWidth;
+    wrapper.style.transform = `scale(${scale})`;
+    // Center it
+    wrapper.style.marginLeft = `${(window.innerWidth - baseWidth * scale) / 2}px`;
+  }
+
+  window.addEventListener('resize', scaleLayout);
+  window.addEventListener('load', () => {
+    scaleLayout();
+    updateResults(); // your existing update function
+  });
+
+  // Your existing updateResults code (unchanged)
+  async function updateResults() {
+    // Keep your fetch and DOM update code here
+  }
+  setInterval(updateResults, 100);
+</script>
+</body>
+</html>
